@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ROOT4 Playground — ROOT4</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b9d564e42c877f46===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3B2314',
+        'on-primary': '#FAF3E3',
+        'primary-container': '#5D402F',
+        'on-primary-container': '#FFEDE5',
+        'secondary': '#8F4E00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF9F43',
+        'on-secondary-container': '#3B2314',
+        'tertiary': '#1F5029',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#A3D9A5',
+        'on-tertiary-container': '#1F5029',
+        'background': '#FAF3E3',
+        'on-background': '#3B2314',
+        'surface': '#FAF3E3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F0E0',
+        'surface-container': '#EFE5D1',
+        'surface-container-high': '#E6DAC2',
+        'on-surface': '#3B2314',
+        'on-surface-variant': '#5D402F',
+        'outline': '#82746E',
+        'outline-variant': '#D4C3BB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#1F5029',
+        'on-success': '#FFFFFF',
+        'bubblegum': '#FF85A1',
+        'pistachio': '#A3D9A5',
+        'tangerine': '#FF9F43',
+        'lavender': '#C7A4FF',
+        'butter': '#FFE66D',
+        'cherry': '#FF4757',
+        'sky': '#7BD3FF',
+        'sticky-yellow': '#FFF3B0',
+        'sticky-pink': '#FFD6E0',
+        'sticky-green': '#D8F3DC',
+        'sticky-lavender': '#E5D4FF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'hand': ['"Reenie Beanie"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '800' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'hand-lg': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'hand-md': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,600&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-dots {
+      background-image: radial-gradient(rgba(59, 35, 20, 0.14) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .washi-pink {
+      background: rgba(255, 133, 161, 0.78);
+      border-left: 2px dashed rgba(59, 35, 20, 0.25);
+      border-right: 2px dashed rgba(59, 35, 20, 0.25);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface paper-dots text-on-surface font-body flex flex-col">
+
+  <!-- Shared Scrapbook App Shell Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+      <a href="../root4-home/Home.html" class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-full border-2 border-dashed border-primary bg-pistachio flex items-center justify-center -rotate-6 shadow-sm">
+          <span class="font-headline text-title-lg text-primary">√4</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="bg-bubblegum text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-2 shadow-sm">R</span>
+          <span class="bg-tangerine text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-2 shadow-sm">O</span>
+          <span class="bg-lavender text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-1 shadow-sm">O</span>
+          <span class="bg-pistachio text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-3 shadow-sm">T</span>
+          <span class="bg-primary text-on-primary font-headline text-title-lg px-gutter-sm rounded-sm -rotate-2 shadow-sm">4</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="../root4-home/Home.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-bubblegum transition-colors duration-state-change">Home</a>
+        <a href="../root4-menu/Menu.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors duration-state-change">Menu</a>
+        <a href="../root4-home/Home.html#story" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-tangerine transition-colors duration-state-change">Our Story</a>
+        <a href="#top" class="bg-lavender text-primary font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border-b-2 border-primary">Playground</a>
+        <a href="#gallery" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-bubblegum transition-colors duration-state-change">Gallery</a>
+        <a href="#events" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors duration-state-change">Events</a>
+        <a href="#contact" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-tangerine transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div class="hidden sm:flex bg-sticky-yellow border border-outline-variant rounded-full px-gutter-md py-gutter-xs items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">search</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums whitespace-nowrap">Milo: <span id="pg-found">0</span>/3</span>
+        </div>
+        <a href="#reservations" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary font-label text-label-lg px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-full shadow-md hover:bg-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">edit_calendar</span>
+          <span data-design-text-token="label-lg">Reserve</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1 max-w-6xl mx-auto w-full px-gutter-md lg:px-gutter-xl py-section space-y-section">
+    <!-- Playground Intro -->
+    <section class="bg-surface-container-lowest p-gutter-xl rounded-sm shadow-lg border border-outline-variant relative flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div class="washi-pink w-24 h-5 absolute -top-2.5 left-10 -rotate-2"></div>
+      <div>
+        <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">welcome to the creative corner</span>
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface">
+          THE ROOT4 PLAYGROUND
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant mt-gutter-xs max-w-prose">
+          Build your dream café mood board, discover your coffee personality, spin the wheel, and hunt for 3 hidden Milo stickers.
+        </p>
+      </div>
+      <button type="button" onclick="spotPgMilo(this)" class="bg-butter border-2 border-dashed border-primary px-gutter-md py-gutter-sm rounded-full font-label text-label-sm text-primary shrink-0 hover:scale-105 transition-transform">
+        ★ Hidden Milo #1
+      </button>
+    </section>
+
+    <!-- A. BUILD YOUR PERFECT CAFÉ MOMENT -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <div class="lg:col-span-7 bg-surface-container-lowest p-gutter-xl rounded-md shadow-lg border border-outline-variant space-y-gutter-lg">
+        <div>
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-secondary block">interactive mood board</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">A. BUILD YOUR PERFECT CAFÉ MOMENT</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant block mb-gutter-xs">1. Drink</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="setBoard(&#39;drink&#39;, &#39;Strawberry Matcha&#39;)" class="bg-sticky-green px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Strawberry Matcha</button>
+              <button type="button" onclick="setBoard(&#39;drink&#39;, &#39;Spanish Latte&#39;)" class="bg-sticky-pink px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Spanish Latte</button>
+              <button type="button" onclick="setBoard(&#39;drink&#39;, &#39;Cappuccino&#39;)" class="bg-sticky-yellow px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Cappuccino</button>
+            </div>
+          </div>
+          <div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant block mb-gutter-xs">2. Dessert</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="setBoard(&#39;dessert&#39;, &#39;Chocolate Croissant&#39;)" class="bg-sticky-yellow px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Chocolate Croissant</button>
+              <button type="button" onclick="setBoard(&#39;dessert&#39;, &#39;Blueberry Cheesecake&#39;)" class="bg-sticky-lavender px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Blueberry Cheesecake</button>
+            </div>
+          </div>
+          <div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant block mb-gutter-xs">3. Mood</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="setBoard(&#39;mood&#39;, &#39;Main Character&#39;)" class="bg-bubblegum px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Main Character</button>
+              <button type="button" onclick="setBoard(&#39;mood&#39;, &#39;Cozy &amp; Unhurried&#39;)" class="bg-pistachio px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Cozy &amp; Unhurried</button>
+            </div>
+          </div>
+          <div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant block mb-gutter-xs">4. Atmosphere</span>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <button type="button" onclick="setBoard(&#39;vibe&#39;, &#39;Sunny Window Seat&#39;)" class="bg-tangerine px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Sunny Window</button>
+              <button type="button" onclick="setBoard(&#39;vibe&#39;, &#39;Indie Vinyl Corner&#39;)" class="bg-lavender px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary">Vinyl Corner</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Personalised Mood Board Output -->
+      <div class="lg:col-span-5 bg-sticky-yellow p-gutter-xl rounded-md shadow-lg border border-outline-variant flex flex-col justify-between">
+        <div>
+          <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">your scrapbook mood board</span>
+          <ul class="mt-gutter-md space-y-gutter-sm font-body text-body-md text-on-surface">
+            <li><strong>Drink:</strong> <span id="board-drink">Strawberry Matcha</span></li>
+            <li><strong>Dessert:</strong> <span id="board-dessert">Chocolate Croissant</span></li>
+            <li><strong>Mood:</strong> <span id="board-mood">Main Character</span></li>
+            <li><strong>Atmosphere:</strong> <span id="board-vibe">Sunny Window Seat</span></li>
+          </ul>
+        </div>
+        <div class="mt-gutter-lg pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-primary">Milo says: &#34;10/10 vibe!&#34;</span>
+          <button type="button" onclick="spotPgMilo(this)" class="bg-surface-container-lowest border border-primary px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-primary">√4 #2</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. COFFEE PERSONALITY QUIZ & C. SPIN THE COFFEE WHEEL -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- B. Personality Quiz -->
+      <div class="lg:col-span-7 bg-surface-container-lowest p-gutter-xl rounded-md shadow-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-secondary block">3-tap mini quiz</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">B. WHAT&#39;S YOUR COFFEE PERSONALITY?</h2>
+          <p id="quiz-question" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface mt-gutter-md">
+            It&#39;s 9:15 AM on a Saturday. What are you doing first?
+          </p>
+        </div>
+
+        <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="answerQuiz(&#39;A&#39;)" class="bg-sticky-pink p-gutter-md rounded-sm text-left font-label text-label-lg text-primary hover:-translate-y-0.5 transition-transform">Ordering something pink &amp; iced</button>
+          <button type="button" onclick="answerQuiz(&#39;B&#39;)" class="bg-sticky-green p-gutter-md rounded-sm text-left font-label text-label-lg text-primary hover:-translate-y-0.5 transition-transform">Straight to double espresso</button>
+          <button type="button" onclick="answerQuiz(&#39;C&#39;)" class="bg-sticky-yellow p-gutter-md rounded-sm text-left font-label text-label-lg text-primary hover:-translate-y-0.5 transition-transform">Hunting for the flakiest croissant</button>
+          <button type="button" onclick="answerQuiz(&#39;D&#39;)" class="bg-sticky-lavender p-gutter-md rounded-sm text-left font-label text-label-lg text-primary hover:-translate-y-0.5 transition-transform">Sketching in a notebook</button>
+        </div>
+
+        <div id="quiz-result" class="hidden bg-pistachio p-gutter-lg rounded-md border border-primary flex items-center justify-between gap-gutter-md">
+          <div>
+            <h3 id="quiz-res-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">The Main Character Matcha</h3>
+            <p id="quiz-res-desc" data-design-text-token="body-md" class="font-body text-body-md text-primary mt-gutter-xs">You bring playlists, aesthetic energy, and zero boring mornings.</p>
+          </div>
+          <button type="button" onclick="resetQuiz()" class="bg-primary text-on-primary font-label text-label-sm px-gutter-md py-gutter-xs rounded-full shrink-0">Retake</button>
+        </div>
+      </div>
+
+      <!-- C. Spin the Coffee Wheel -->
+      <div class="lg:col-span-5 bg-sticky-pink p-gutter-xl rounded-md shadow-lg border border-outline-variant flex flex-col items-center justify-between text-center gap-gutter-md">
+        <div>
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">feeling indecisive?</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">C. SPIN THE COFFEE WHEEL</h2>
+        </div>
+
+        <div class="relative flex items-center justify-center">
+          <div id="pg-wheel" class="w-44 h-44 rounded-full border-4 border-primary shadow-lg transition-transform duration-700" style="background: conic-gradient(#FF85A1 0 72deg, #A3D9A5 72deg 144deg, #FF9F43 144deg 216deg, #C7A4FF 216deg 288deg, #FFE66D 288deg 360deg);"></div>
+          <div class="w-12 h-12 rounded-full bg-surface-container-lowest border-2 border-primary absolute flex items-center justify-center font-headline text-title-md text-primary">√4</div>
+        </div>
+
+        <p id="wheel-prompt" data-design-text-token="hand-lg" class="font-hand text-hand-lg text-primary">“Tap Spin to let Milo decide!”</p>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="spinWheel()" class="bg-primary text-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-full shadow-md hover:bg-primary-container transition-colors">
+            Spin the Wheel
+          </button>
+          <button type="button" onclick="spotPgMilo(this)" class="bg-surface-container-lowest border border-primary px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-primary">√4 #3</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Scrapbook Footer -->
+  <footer class="bg-primary text-on-primary mt-section">
+    <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div>
+        <span class="font-headline text-headline-md block">ROOT4 (√4)</span>
+        <p data-design-text-token="hand-md" class="font-hand text-hand-md text-butter">Rooted in Coffee, Made for Moments.</p>
+      </div>
+      <a href="#top" aria-label="Back to top coffee cup" class="bg-tangerine text-primary px-gutter-md py-gutter-sm rounded-full font-label text-label-sm inline-flex items-center gap-gutter-xs hover:-translate-y-1 transition-transform">
+        <span class="material-symbols-outlined" aria-hidden="true">coffee</span>
+        <span>Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    function setBoard(key, val) {
+      document.getElementById(`board-${key}`).textContent = val;
+    }
+
+    const quizResults = {
+      A: ['The Main Character Matcha', 'You bring playlists, aesthetic energy, and zero boring mornings.'],
+      B: ['The Double-Shot Dynamo', 'You answer emails before 9 AM and still have time for a pastry.'],
+      C: ['The Croissy Connoisseur', 'Life is short; always order the flaky chocolate croissant first.'],
+      D: ['The Scrapbook Dreamer', 'You turn every quiet café corner into your personal art studio.']
+    };
+
+    function answerQuiz(choice) {
+      const [title, desc] = quizResults[choice];
+      document.getElementById('quiz-res-title').textContent = title;
+      document.getElementById('quiz-res-desc').textContent = desc;
+      document.getElementById('quiz-options').classList.add('hidden');
+      document.getElementById('quiz-result').classList.remove('hidden');
+    }
+
+    function resetQuiz() {
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-options').classList.remove('hidden');
+    }
+
+    let angle = 0;
+    const wheelPrompts = [
+      'Try something new!',
+      'Have a dessert day!',
+      'Take a little break!',
+      'Discover a new favourite!',
+      'Make today a coffee day!'
+    ];
+    function spinWheel() {
+      angle += 360 + Math.floor(Math.random() * 300);
+      document.getElementById('pg-wheel').style.transform = `rotate(${angle}deg)`;
+      const pick = wheelPrompts[Math.floor(Math.random() * wheelPrompts.length)];
+      document.getElementById('wheel-prompt').textContent = `“${pick}”`;
+    }
+
+    const pgFound = new Set();
+    function spotPgMilo(btn) {
+      pgFound.add(btn.textContent.trim());
+      document.getElementById('pg-found').textContent = pgFound.size;
+      btn.classList.add('bg-pistachio');
+    }
+  </script>
+
+
+</body></html>

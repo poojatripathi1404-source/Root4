@@ -1,0 +1,6 @@
+{
+  "name": "ROOT4 — Good Coffee. Weird Little Moments.",
+  "description": "A playful scrapbook café web experience for ROOT4 featuring an interactive menu, origin story comic, coffee playground, Polaroid gallery, events, reservations, and contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

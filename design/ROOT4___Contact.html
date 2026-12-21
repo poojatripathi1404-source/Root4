@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — ROOT4</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b9d564e42c877f46===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3B2314',
+        'on-primary': '#FAF3E3',
+        'primary-container': '#5D402F',
+        'on-primary-container': '#FFEDE5',
+        'secondary': '#8F4E00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF9F43',
+        'on-secondary-container': '#3B2314',
+        'tertiary': '#1F5029',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#A3D9A5',
+        'on-tertiary-container': '#1F5029',
+        'background': '#FAF3E3',
+        'on-background': '#3B2314',
+        'surface': '#FAF3E3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F0E0',
+        'surface-container': '#EFE5D1',
+        'surface-container-high': '#E6DAC2',
+        'on-surface': '#3B2314',
+        'on-surface-variant': '#5D402F',
+        'outline': '#82746E',
+        'outline-variant': '#D4C3BB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#1F5029',
+        'on-success': '#FFFFFF',
+        'bubblegum': '#FF85A1',
+        'pistachio': '#A3D9A5',
+        'tangerine': '#FF9F43',
+        'lavender': '#C7A4FF',
+        'butter': '#FFE66D',
+        'cherry': '#FF4757',
+        'sky': '#7BD3FF',
+        'sticky-yellow': '#FFF3B0',
+        'sticky-pink': '#FFD6E0',
+        'sticky-green': '#D8F3DC',
+        'sticky-lavender': '#E5D4FF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'hand': ['"Reenie Beanie"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '800' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'hand-lg': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'hand-md': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,600&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-dots { background-image: radial-gradient(rgba(59, 35, 20, 0.14) 1px, transparent 1px); background-size: 22px 22px; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface paper-dots text-on-surface font-body flex flex-col">
+
+  <!-- Shared Scrapbook App Shell Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+      <a href="../root4-home/Home.html" class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-full border-2 border-dashed border-primary bg-pistachio flex items-center justify-center -rotate-6 shadow-sm">
+          <span class="font-headline text-title-lg text-primary">√4</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="bg-bubblegum text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-2 shadow-sm">R</span>
+          <span class="bg-tangerine text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-2 shadow-sm">O</span>
+          <span class="bg-lavender text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-1 shadow-sm">O</span>
+          <span class="bg-pistachio text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-3 shadow-sm">T</span>
+          <span class="bg-primary text-on-primary font-headline text-title-lg px-gutter-sm rounded-sm -rotate-2 shadow-sm">4</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="../root4-home/Home.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-bubblegum transition-colors">Home</a>
+        <a href="../root4-menu/Menu.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors">Menu</a>
+        <a href="../root4-story/Story.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-tangerine transition-colors">Our Story</a>
+        <a href="../root4-playground/Playground.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-lavender transition-colors">Playground</a>
+        <a href="../root4-gallery/Gallery.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-bubblegum transition-colors">Gallery</a>
+        <a href="../root4-events/Events.html" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors">Events</a>
+        <a href="#top" class="bg-tangerine text-primary font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border-b-2 border-primary">Contact</a>
+      </nav>
+      <a href="../root4-reservations/Reservations.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary font-label text-label-lg px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-full shadow-md hover:bg-primary-container transition-colors">
+        <span class="material-symbols-outlined" aria-hidden="true">edit_calendar</span>
+        <span data-design-text-token="label-lg">Reserve</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1 max-w-6xl mx-auto w-full px-gutter-md lg:px-gutter-xl py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+    <!-- Left: Location, Hours & Croissy Message Bubble -->
+    <section class="lg:col-span-5 space-y-gutter-lg">
+      <div>
+        <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">say hello anytime</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+          LET&#39;S HAVE A LITTLE COFFEE MOMENT.
+        </h1>
+      </div>
+
+      <div class="bg-surface-container-lowest p-gutter-lg rounded-md shadow-md border border-outline-variant space-y-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Address:</strong> 42 Sunny Terrazzo Lane, Arts District</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Hours:</strong> Daily 8:00 AM – 8:00 PM</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Email:</strong> hello@root4cafe.com</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Social:</strong> @root4cafe (Instagram &amp; TikTok)</p>
+      </div>
+
+      <!-- Croissy Holding a Message Bubble -->
+      <div class="bg-sticky-green p-gutter-lg rounded-md shadow-md border border-outline-variant flex items-center gap-gutter-md">
+        <svg class="w-24 h-20 shrink-0" viewBox="0 0 120 90">
+          <path d="M18 60 C10 38 30 16 60 16 C90 16 110 38 102 60 C95 72 80 68 74 58 C66 64 54 64 46 58 C40 68 25 72 18 60 Z" fill="#FF9F43" stroke="#3B2314" stroke-width="3.5" stroke-linejoin="round"></path>
+          <circle cx="50" cy="40" r="3.5" fill="#3B2314"></circle>
+          <circle cx="70" cy="40" r="3.5" fill="#3B2314"></circle>
+          <path d="M54 49 Q60 54 66 49" fill="none" stroke="#3B2314" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+        <div class="bg-surface-container-lowest px-gutter-md py-gutter-sm rounded-md border border-primary">
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-primary">Croissy says: “Drop by for a warm croissant!”</span>
+        </div>
+      </div>
+
+      <!-- Stylized Map Placeholder -->
+      <div class="bg-sticky-yellow p-gutter-lg rounded-md border-2 border-dashed border-primary text-center">
+        <span class="material-symbols-outlined text-primary">location_on</span>
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary mt-gutter-xs">ROOT4 Corner • 2 min walk from Central Park</p>
+      </div>
+    </section>
+
+    <!-- Right: Contact Form -->
+    <section class="lg:col-span-7 bg-surface-container-lowest p-gutter-xl rounded-sm shadow-lg border border-outline-variant">
+      <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-gutter-md">Send Us a Note</h2>
+      <form id="contact-form" novalidate onsubmit="submitContact(event)" class="space-y-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Your Name *</span>
+          <input id="c-name" type="text" placeholder="Alex Rivera" class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          <span id="c-err-name" role="alert" class="hidden text-error text-label-sm font-label">Please enter your name.</span>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Email *</span>
+          <input id="c-email" type="email" placeholder="alex@example.com" class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary">
+          <span id="c-err-email" role="alert" class="hidden text-error text-label-sm font-label">Please enter a valid email.</span>
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Message *</span>
+          <textarea id="c-msg" rows="4" placeholder="Tell us about your event, workshop idea, or favourite drink..." class="bg-surface-container-lowest border border-outline-variant rounded-DEFAULT px-gutter-md py-gutter-sm text-body-md text-on-surface focus:border-primary focus:ring-primary"></textarea>
+          <span id="c-err-msg" role="alert" class="hidden text-error text-label-sm font-label">Please write a short message.</span>
+        </label>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="bg-tangerine text-primary font-label text-label-lg px-gutter-xl py-gutter-md rounded-full shadow-md hover:-translate-y-0.5 transition-transform">
+          <span data-design-text-token="label-lg">Send Note to ROOT4</span>
+        </button>
+      </form>
+
+      <div id="c-success" class="hidden mt-gutter-md bg-sticky-green p-gutter-lg rounded-md border border-primary">
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary">Got it! Milo &amp; the team will reply soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-on-primary mt-section">
+    <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div>
+        <span class="font-headline text-headline-md block">ROOT4 (√4)</span>
+        <p data-design-text-token="hand-md" class="font-hand text-hand-md text-butter">Rooted in Coffee, Made for Moments.</p>
+      </div>
+      <a href="#top" aria-label="Back to top coffee cup" class="bg-tangerine text-primary px-gutter-md py-gutter-sm rounded-full font-label text-label-sm inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined" aria-hidden="true">coffee</span>
+        <span>Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    function submitContact(e) {
+      e.preventDefault();
+      const name = document.getElementById('c-name').value.trim();
+      const email = document.getElementById('c-email').value.trim();
+      const msg = document.getElementById('c-msg').value.trim();
+      let ok = true;
+      document.getElementById('c-err-name').classList.toggle('hidden', !!name);
+      if (!name) ok = false;
+      const emailOk = email.includes('@') && email.includes('.');
+      document.getElementById('c-err-email').classList.toggle('hidden', emailOk);
+      if (!emailOk) ok = false;
+      document.getElementById('c-err-msg').classList.toggle('hidden', !!msg);
+      if (!msg) ok = false;
+      if (ok) {
+        document.getElementById('contact-form').classList.add('hidden');
+        document.getElementById('c-success').classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROOT4 — Good Coffee. Weird Little Moments.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b9d564e42c877f46===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#3B2314',
+        'on-primary': '#FAF3E3',
+        'primary-container': '#5D402F',
+        'on-primary-container': '#FFEDE5',
+        'secondary': '#8F4E00',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF9F43',
+        'on-secondary-container': '#3B2314',
+        'tertiary': '#1F5029',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#A3D9A5',
+        'on-tertiary-container': '#1F5029',
+        'background': '#FAF3E3',
+        'on-background': '#3B2314',
+        'surface': '#FAF3E3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F0E0',
+        'surface-container': '#EFE5D1',
+        'surface-container-high': '#E6DAC2',
+        'on-surface': '#3B2314',
+        'on-surface-variant': '#5D402F',
+        'outline': '#82746E',
+        'outline-variant': '#D4C3BB',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#1F5029',
+        'on-success': '#FFFFFF',
+        'bubblegum': '#FF85A1',
+        'pistachio': '#A3D9A5',
+        'tangerine': '#FF9F43',
+        'lavender': '#C7A4FF',
+        'butter': '#FFE66D',
+        'cherry': '#FF4757',
+        'sky': '#7BD3FF',
+        'sticky-yellow': '#FFF3B0',
+        'sticky-pink': '#FFD6E0',
+        'sticky-green': '#D8F3DC',
+        'sticky-lavender': '#E5D4FF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'hand': ['"Reenie Beanie"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '800' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'hand-lg': ['30px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'hand-md': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,600&amp;family=Plus+Jakarta+Sans:wght@500;700;800&amp;family=Reenie+Beanie&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-dots {
+      background-image: radial-gradient(rgba(59, 35, 20, 0.14) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .washi-pink {
+      background: rgba(255, 133, 161, 0.78);
+      border-left: 2px dashed rgba(59, 35, 20, 0.25);
+      border-right: 2px dashed rgba(59, 35, 20, 0.25);
+    }
+    .washi-green {
+      background: rgba(163, 217, 165, 0.84);
+      border-left: 2px dashed rgba(59, 35, 20, 0.25);
+      border-right: 2px dashed rgba(59, 35, 20, 0.25);
+    }
+    .washi-lavender {
+      background: rgba(199, 164, 255, 0.8);
+      border-left: 2px dashed rgba(59, 35, 20, 0.25);
+      border-right: 2px dashed rgba(59, 35, 20, 0.25);
+    }
+    .sticker-shadow {
+      filter: drop-shadow(0 6px 10px rgba(59, 35, 20, 0.18));
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(6px); opacity: 0; }
+      45% { opacity: 0.9; }
+      100% { transform: translateY(-24px); opacity: 0; }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+    @keyframes miloJump {
+      0%, 100% { transform: translateY(0) scale(1, 1); }
+      30% { transform: translateY(-22px) scale(0.95, 1.06); }
+      65% { transform: translateY(0) scale(1.06, 0.94); }
+    }
+    @keyframes miloDance {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      25% { transform: rotate(-10deg) translateY(-8px); }
+      75% { transform: rotate(10deg) translateY(-8px); }
+    }
+    @keyframes croissyWiggle {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(6deg); }
+    }
+    .steam-1 { animation: steamRise 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .steam-2 { animation: steamRise 2.4s ease-in-out 0.8s infinite; transform-box: fill-box; transform-origin: center; }
+    .steam-3 { animation: steamRise 2.4s ease-in-out 1.6s infinite; transform-box: fill-box; transform-origin: center; }
+    .float-soft { animation: floatSoft 4s ease-in-out infinite; }
+    .animate-jump { animation: miloJump 0.65s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .animate-dance { animation: miloDance 0.5s ease-in-out 3; }
+    .animate-wiggle { animation: croissyWiggle 2.6s ease-in-out infinite; }
+  </style>
+</head>
+<body class="min-h-screen bg-surface paper-dots text-on-surface font-body flex flex-col">
+
+  <!-- Shared Scrapbook App Shell Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-6xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+      <!-- Custom √4 + Cutout ROOT4 Logo -->
+      <a href="#top" class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-full border-2 border-dashed border-primary bg-pistachio flex items-center justify-center -rotate-6 shadow-sm">
+          <span class="font-headline text-title-lg text-primary">√4</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="bg-bubblegum text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-2 shadow-sm">R</span>
+          <span class="bg-tangerine text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-2 shadow-sm">O</span>
+          <span class="bg-lavender text-primary font-headline text-title-lg px-gutter-xs rounded-sm -rotate-1 shadow-sm">O</span>
+          <span class="bg-pistachio text-primary font-headline text-title-lg px-gutter-xs rounded-sm rotate-3 shadow-sm">T</span>
+          <span class="bg-primary text-on-primary font-headline text-title-lg px-gutter-sm rounded-sm -rotate-2 shadow-sm">4</span>
+        </div>
+      </a>
+
+      <!-- Journal-Tab Navigation (8 Pages) -->
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-xs">
+        <a href="#top" class="bg-bubblegum text-primary font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border-b-2 border-primary">Home</a>
+        <a href="#menu" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors duration-state-change">Menu</a>
+        <a href="#story" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-tangerine transition-colors duration-state-change">Our Story</a>
+        <a href="#playground" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-lavender transition-colors duration-state-change">Playground</a>
+        <a href="#gallery" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-bubblegum transition-colors duration-state-change">Gallery</a>
+        <a href="#events" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-pistachio transition-colors duration-state-change">Events</a>
+        <a href="#contact" class="bg-surface-container-lowest text-on-surface font-label text-label-sm px-gutter-md py-gutter-sm rounded-t-md border border-outline-variant hover:bg-tangerine transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Right Actions: Find Milo Counter + Reserve CTA -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div class="hidden sm:flex bg-sticky-yellow border border-outline-variant rounded-full px-gutter-md py-gutter-xs items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">search</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums whitespace-nowrap">Milo: <span id="found-count">0</span>/3</span>
+        </div>
+        <a href="#reservations" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs bg-primary text-on-primary font-label text-label-lg px-gutter-md lg:px-gutter-lg py-gutter-sm rounded-full shadow-md hover:bg-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">edit_calendar</span>
+          <span data-design-text-token="label-lg">Reserve</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- HERO SPREAD -->
+    <section class="max-w-6xl mx-auto px-gutter-xl pt-section pb-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <!-- Left: Torn-Paper Collage Card -->
+      <div class="lg:col-span-6 relative bg-surface-container-lowest p-gutter-xl rounded-sm shadow-xl border border-outline-variant">
+        <div class="washi-pink w-28 h-6 absolute -top-3 left-8 -rotate-3"></div>
+        <div class="washi-green w-24 h-6 absolute -top-3 right-10 rotate-3"></div>
+
+        <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block mb-gutter-xs">
+          “Rooted in Coffee, Made for Moments.”
+        </span>
+
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance">
+          GOOD COFFEE.<br>
+          <span class="italic text-secondary underline decoration-wavy decoration-pistachio">WEIRD</span> LITTLE MOMENTS.
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant mt-gutter-md max-w-prose text-pretty">
+          Welcome to ROOT4. A little coffee, a little chaos and a whole lot of happiness — pinned together with warm pastries, Polaroids, and Milo &amp; Croissy.
+        </p>
+
+        <div class="mt-gutter-lg flex flex-wrap items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#moods" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-tangerine text-primary font-label text-label-lg px-gutter-lg py-gutter-md rounded-full shadow-md hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">ENTER THE ROOT4 WORLD</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-lowest text-primary border-2 border-dashed border-primary font-label text-label-lg px-gutter-lg py-gutter-md rounded-full hover:bg-pistachio transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">EXPLORE THE MENU</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Polaroids + Giant Interactive Milo Cup Sticker -->
+      <div class="lg:col-span-6 relative min-h-[420px] flex items-center justify-center">
+        <!-- Polaroid 1 -->
+        <div class="bg-surface-container-lowest p-gutter-md pb-gutter-xl shadow-xl border border-outline-variant w-56 absolute -top-2 left-0 -rotate-6 hover:rotate-0 transition-transform duration-state-change z-30">
+          <div class="washi-pink w-20 h-5 absolute -top-2.5 left-1/2 -translate-x-1/2 rotate-2"></div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDljCWVONoW5Xfav2RWmPzk3JiRQgmtudfIFceN8oW3JY5tvCIQ0SnsO4--a7ReYhao1_qpZbHDQL3zK900pSgsEivGT68grOUd2V8p_B4KBSuxQjgVslnjhQsqbv7Js2Ut2C9fpRPivkYWeu9-_wtnbd0nz-J__S-k3mgHxKQn383-AwnhKgaziiDrJJRAaUf27sVHKSGdMmOh59rhYRm09w7EIS3RQ4sEKx65_xKw4GQI-SOluDjUQfsKdUI" alt="Friends clinking iced coffee at ROOT4" class="w-full h-40 object-cover" data-stitch-original-src="61a5b53a3b414115===../../images/cafe_friends_moment.jpg">
+          <p data-design-text-token="hand-md" class="font-hand text-hand-md text-center mt-gutter-sm text-on-surface">sunny iced coffee cheers</p>
+        </div>
+
+        <!-- Polaroid 2 -->
+        <div class="bg-surface-container-lowest p-gutter-md pb-gutter-xl shadow-xl border border-outline-variant w-56 absolute bottom-0 right-0 rotate-6 hover:rotate-0 transition-transform duration-state-change z-10">
+          <div class="washi-green w-20 h-5 absolute -top-2.5 left-1/2 -translate-x-1/2 -rotate-3"></div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTRdhTzBjPKKe0m6S_ilR_JbUt0BAiizt12M5K_BwueZ_emKRtyKLbovUu59tTo-hc9L1O3Hn1fULOQlPyXd9AnXcSJHFDgBdkg9Qwxm3m2aQbSmoBMBCIj1yS94vHB1ecp1KV6wem4mTb6mwoBIGqaXdKTs7E0zHqnAJ_VKJ-nsaBe_9njNGMAkiNwJ1BfBUZhvWiDh40ltl3NaacOSMmN7HZBc010Dwkf7eHDVx_6DZpLGP3hhcDzV_BH3ob" alt="Strawberry matcha and latte art" class="w-full h-40 object-cover" data-stitch-original-src="c4b80ebcf9734436===../../images/cafe_drinks_overhead.jpg">
+          <p data-design-text-token="hand-md" class="font-hand text-hand-md text-center mt-gutter-sm text-on-surface">strawberry matcha club</p>
+        </div>
+
+        <!-- Giant Hero Milo Sticker (Clickable) -->
+        <button type="button" onclick="heroMiloJump()" aria-label="Tap Milo to make him jump" class="relative z-20 sticker-shadow cursor-pointer flex flex-col items-center rounded-full focus-visible:ring-2 focus-visible:ring-primary">
+          <div id="hero-milo-bubble" class="bg-sticky-yellow border border-outline-variant px-gutter-md py-gutter-xs rounded-md shadow-md mb-gutter-xs float-soft">
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md text-primary">&#34;Tap me for a coffee bounce!&#34;</span>
+          </div>
+          <svg id="hero-milo-svg" class="w-56 h-56 overflow-visible" viewBox="0 0 200 200">
+            <!-- White Die-Cut Sticker Backing -->
+            <circle cx="100" cy="108" r="82" fill="#FFFFFF"></circle>
+            <!-- Steam -->
+            <path class="steam-1" d="M78 44 C72 32 86 24 80 12" fill="none" stroke="#FF9F43" stroke-width="4" stroke-linecap="round"></path>
+            <path class="steam-2" d="M100 38 C94 26 108 18 102 6" fill="none" stroke="#FF85A1" stroke-width="4" stroke-linecap="round"></path>
+            <path class="steam-3" d="M122 44 C116 32 130 24 124 12" fill="none" stroke="#A3D9A5" stroke-width="4" stroke-linecap="round"></path>
+            <!-- Arms -->
+            <path d="M52 108 C34 96 32 76 42 68" fill="none" stroke="#3B2314" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M148 112 C166 120 170 136 160 144" fill="none" stroke="#3B2314" stroke-width="5" stroke-linecap="round"></path>
+            <!-- Legs -->
+            <path d="M84 158 L80 176" stroke="#3B2314" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M116 158 L120 176" stroke="#3B2314" stroke-width="5" stroke-linecap="round"></path>
+            <!-- Cup -->
+            <path d="M52 74 L148 74 L136 156 C134 162 122 164 100 164 C78 164 66 162 64 156 Z" fill="#C7A4FF" stroke="#3B2314" stroke-width="4" stroke-linejoin="round"></path>
+            <path d="M144 88 C166 88 166 126 140 126" fill="none" stroke="#3B2314" stroke-width="7" stroke-linecap="round"></path>
+            <ellipse cx="100" cy="74" rx="48" ry="11" fill="#5D402F" stroke="#3B2314" stroke-width="3.5"></ellipse>
+            <!-- Face -->
+            <circle cx="84" cy="112" r="5" fill="#3B2314"></circle>
+            <circle cx="116" cy="112" r="5" fill="#3B2314"></circle>
+            <ellipse cx="72" cy="122" rx="6" ry="3.5" fill="#FF85A1"></ellipse>
+            <ellipse cx="128" cy="122" rx="6" ry="3.5" fill="#FF85A1"></ellipse>
+            <path d="M89 124 Q100 136 111 124" fill="none" stroke="#3B2314" stroke-width="3.5" stroke-linecap="round"></path>
+          </svg>
+        </button>
+
+        <!-- Hidden Milo #1 -->
+        <button type="button" onclick="findMilo(this, &#39;Hero Polaroid Corner&#39;)" title="Hidden Milo!" class="absolute bottom-4 left-6 z-30 w-10 h-10 rounded-full bg-butter border border-primary flex items-center justify-center shadow-md hover:scale-110 transition-transform">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">√4</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION A: WHAT'S YOUR COFFEE MOOD? -->
+    <section id="moods" class="max-w-6xl mx-auto px-gutter-xl py-section">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">pick a sticky note ↓</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+            WHAT&#39;S YOUR COFFEE MOOD?
+          </h2>
+        </div>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Click a card to reveal your drink &amp; Milo&#39;s reaction.</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- COMPONENT: card-interactive-2 -->
+        <div role="button" tabindex="0" onclick="selectMood(&#39;Sleepy&#39;, &#39;Cappuccino&#39;, &#39;A warm, foamy hug for eyes that are only 40% open yet.&#39;, &#39;Milo is wrapping you in a cinnamon blanket!&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-sticky-yellow p-gutter-lg shadow-md border-t-8 border-tangerine cursor-pointer hover:-translate-y-1 transition-transform duration-state-change ease-state-change flex flex-col justify-between">
+          <div>
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">mood 01</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mt-gutter-xs">Sleepy</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-gutter-md">→ Cappuccino</p>
+        </div>
+
+        <div role="button" tabindex="0" onclick="selectMood(&#39;Feeling Fancy&#39;, &#39;Spanish Latte&#39;, &#39;Sweet condensed milk, silky espresso, and zero apologies for being extra.&#39;, &#39;Milo put on a tiny bow tie for you!&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-sticky-pink p-gutter-lg shadow-md border-t-8 border-bubblegum cursor-pointer hover:-translate-y-1 transition-transform duration-state-change ease-state-change flex flex-col justify-between">
+          <div>
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">mood 02</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mt-gutter-xs">Feeling Fancy</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-gutter-md">→ Spanish Latte</p>
+        </div>
+
+        <div role="button" tabindex="0" onclick="selectMood(&#39;Main Character Energy&#39;, &#39;Strawberry Matcha&#39;, &#39;Bright pink strawberry puree meets ceremonial green matcha. Pure cinema.&#39;, &#39;Milo is playing your theme song!&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-sticky-green p-gutter-lg shadow-md border-t-8 border-pistachio cursor-pointer hover:-translate-y-1 transition-transform duration-state-change ease-state-change flex flex-col justify-between">
+          <div>
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">mood 03</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mt-gutter-xs">Main Character Energy</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-gutter-md">→ Strawberry Matcha</p>
+        </div>
+
+        <div role="button" tabindex="0" onclick="selectMood(&#39;Need to Focus&#39;, &#39;Espresso&#39;, &#39;Bold, crisp, and ready to finish that three-week-old to-do list in 20 minutes.&#39;, &#39;Milo salutes your productivity!&#39;)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-sticky-lavender p-gutter-lg shadow-md border-t-8 border-lavender cursor-pointer hover:-translate-y-1 transition-transform duration-state-change ease-state-change flex flex-col justify-between">
+          <div>
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">mood 04</span>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mt-gutter-xs">Need to Focus</h3>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface mt-gutter-md">→ Espresso</p>
+        </div>
+      </div>
+
+      <!-- Expanded Mood Reveal -->
+      <div id="mood-reveal" class="mt-gutter-lg bg-surface-container-lowest p-gutter-lg rounded-md border border-outline-variant shadow-md flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-14 h-14 rounded-full bg-pistachio flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-primary">local_cafe</span>
+          </div>
+          <div>
+            <h3 id="mood-title" data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Pick a mood card above</h3>
+            <p id="mood-desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">We&#39;ll match your vibe to the right ROOT4 cup.</p>
+          </div>
+        </div>
+        <span id="mood-milo" data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary">“Waiting for your order!”</span>
+      </div>
+    </section>
+
+    <!-- SECTION B: MEET THE ROOT4 GANG -->
+    <section id="story" class="max-w-6xl mx-auto px-gutter-xl py-section">
+      <div class="mb-gutter-lg">
+        <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">stickers with feelings</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+          MEET THE ROOT4 GANG
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+        <!-- Milo Card -->
+        <article class="bg-surface-container-lowest p-gutter-xl rounded-md shadow-lg border border-outline-variant relative flex flex-col sm:flex-row items-center gap-gutter-lg">
+          <div class="washi-lavender w-24 h-6 absolute -top-3 left-8 -rotate-2"></div>
+          <svg id="gang-milo" class="w-36 h-36 shrink-0 sticker-shadow" viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="62" fill="#FFF3B0"></circle>
+            <path d="M40 46 L100 46 L92 104 L48 104 Z" fill="#C7A4FF" stroke="#3B2314" stroke-width="3.5" stroke-linejoin="round"></path>
+            <path d="M98 56 C114 56 114 82 95 82" fill="none" stroke="#3B2314" stroke-width="5" stroke-linecap="round"></path>
+            <circle cx="60" cy="72" r="4" fill="#3B2314"></circle>
+            <circle cx="80" cy="72" r="4" fill="#3B2314"></circle>
+            <path d="M63 83 Q70 90 77 83" fill="none" stroke="#3B2314" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Milo — The Coffee Cup</h3>
+            <p id="milo-gang-quote" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Always caffeinated, slightly dramatic, and ready to dance if you tap below.
+            </p>
+            <div class="flex flex-wrap gap-gutter-sm mt-gutter-xs">
+              <button type="button" onclick="danceMilo()" class="bg-bubblegum text-primary font-label text-label-sm px-gutter-md py-gutter-xs rounded-full">Dance</button>
+              <button type="button" onclick="quoteMilo()" class="bg-pistachio text-primary font-label text-label-sm px-gutter-md py-gutter-xs rounded-full">Say Hi</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Croissy Card -->
+        <article class="bg-surface-container-lowest p-gutter-xl rounded-md shadow-lg border border-outline-variant relative flex flex-col sm:flex-row items-center gap-gutter-lg">
+          <div class="washi-pink w-24 h-6 absolute -top-3 right-8 rotate-2"></div>
+          <svg id="gang-croissy" class="w-36 h-36 shrink-0 sticker-shadow animate-wiggle" viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="62" fill="#D8F3DC"></circle>
+            <path d="M26 86 C18 62 38 38 70 38 C102 38 122 62 114 86 C106 98 90 94 84 82 C76 90 64 90 56 82 C50 94 34 98 26 86 Z" fill="#FF9F43" stroke="#3B2314" stroke-width="3.5" stroke-linejoin="round"></path>
+            <circle cx="59" cy="64" r="4" fill="#3B2314"></circle>
+            <circle cx="81" cy="64" r="4" fill="#3B2314"></circle>
+            <path d="M64 74 Q70 80 76 74" fill="none" stroke="#3B2314" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Croissy — The Croissant</h3>
+            <p id="croissy-gang-quote" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Golden, flaky, and secretly judging anyone who skips dessert.
+            </p>
+            <div class="flex flex-wrap gap-gutter-sm mt-gutter-xs">
+              <button type="button" onclick="quoteCroissy()" class="bg-tangerine text-primary font-label text-label-sm px-gutter-md py-gutter-xs rounded-full">Peek &amp; Chat</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION C: THE GOOD STUFF (Asymmetric Scrapbook Showcase) -->
+    <section id="menu" class="max-w-6xl mx-auto px-gutter-xl py-section">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div>
+          <span data-design-text-token="hand-lg" class="font-hand text-hand-lg text-secondary block">fresh out of the kitchen</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+            THE GOOD STUFF
+          </h2>
+        </div>
+        <button type="button" onclick="findMilo(this, &#39;Menu Sticker&#39;)" class="bg-sticky-pink border border-outline-variant px-gutter-md py-gutter-xs rounded-full font-label text-label-sm text-primary hover:scale-105 transition-transform">
+          ★ Spot Hidden Milo #2
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- Large Left Photo -->
+        <article class="md:col-span-7 bg-surface-container-lowest p-gutter-md rounded-sm shadow-lg border border-outline-variant flex flex-col justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8hjNzxAVgBwSlZOCXHQoUCBA31VyD6J2EBFpIFBaa8Dwnz7WDHs2da_Om9EZYtP-iT_wtp_cps8uguiklPMTdQi9-RU1IKr_IEPv3gOdJw9VtJiwcYbK7fGngPYs--_Tz2GhpHqPlN_pHo9iTkLtSzyg5VCmkdHBpFQArHpzrYjXocrhzEW_m5HmPwk5PwqswWEo3OBMMEeV1nhCXfRzKDdwHpd-9ogdeH6bgSnSmKBSy10GFMBXgkMnthFvRAjw" alt="Sunlit ROOT4 interior" class="w-full h-64 object-cover" data-stitch-original-src="c90991e89ed1f7ce===../../images/cafe_interior_eclectic.jpg">
+          <div class="pt-gutter-md flex items-center justify-between gap-gutter-md">
+            <div>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">The ROOT4 Corner</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Colourful chairs, sunlit tables, and playlists worth Shazaming.</p>
+            </div>
+            <span data-design-text-token="hand-md" class="font-hand text-hand-md bg-sticky-yellow px-gutter-md py-gutter-xs rounded-sm">open daily 8–8</span>
+          </div>
+        </article>
+
+        <!-- Right Stacked Food Polaroid -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-5 bg-surface-container-lowest p-gutter-md rounded-sm shadow-lg border border-outline-variant flex flex-col justify-between gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2Hx5LVyzbEOQ_CfyAjMnuv971jtUYvc51CRdtNAFkAt30Mdinw2VbYLTsmFZCjAxKV2Kv9fyAC94PdmsSBSn5FyaA98AVkRzPKIl5vvoqmzkUCpb2u4xfAMRWvZSF_kD2k_aEmYfuX8EjfWfNjisDcr-iYMSA-nT9dx2F_Yr7iYkYp-afHgVqVqKjKBwhCsqTbl1SKoKX2BapuuPGaEIZQA168qePDXfJtmyW0EwZ5_Yd4I1bnLjXMozL-Q" alt="Chocolate Croissant and Blueberry Cheesecake" class="w-full h-56 object-cover" data-stitch-original-src="48292afdebaa1a58===../../images/cafe_pastries_plate.jpg">
+          <header>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Chocolate Croissant &amp; Cheesecake</h3>
+            <p data-design-text-token="hand-md" class="font-hand text-hand-md text-secondary">croissy&#39;s personal favourites</p>
+          </header>
+          <div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Baked every morning with dark chocolate batons and wild blueberry compote.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION D & E: A LITTLE SECRET + A NOTE FROM MILO -->
+    <section id="playground" class="max-w-6xl mx-auto px-gutter-xl py-section grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+      <!-- D. A Little Secret -->
+      <div class="bg-sticky-lavender p-gutter-xl rounded-md shadow-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">mystery envelope</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">A LITTLE SECRET</h2>
+          <p id="secret-text" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface mt-gutter-sm">
+            Tap the button below to unseal a random ROOT4 fun fact or hidden café note.
+          </p>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-md">
+          <button type="button" onclick="revealSecret()" class="bg-primary text-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-full hover:bg-primary-container transition-colors">
+            Open Mystery Box
+          </button>
+          <button type="button" onclick="findMilo(this, &#39;Secret Corner&#39;)" class="bg-surface-container-lowest border border-primary px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm text-primary">
+            √4 #3
+          </button>
+        </div>
+      </div>
+
+      <!-- E. A Note From Milo -->
+      <div class="bg-sticky-yellow p-gutter-xl rounded-md shadow-lg border border-outline-variant flex flex-col justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="hand-md" class="font-hand text-hand-md text-on-surface-variant block">pinned on the counter</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">A NOTE FROM MILO</h2>
+          <p id="milo-note" data-design-text-token="hand-lg" class="font-hand text-hand-lg text-primary mt-gutter-md">
+            “You deserve a coffee break.”
+          </p>
+        </div>
+        <div>
+          <button type="button" onclick="nextMiloNote()" class="bg-surface-container-lowest text-primary border-2 border-dashed border-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-full hover:bg-pistachio transition-colors">
+            Next Note from Milo →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Scrapbook Footer + Back-to-Top Coffee Cup -->
+  <footer id="contact" class="bg-primary text-on-primary mt-section">
+    <div class="max-w-6xl mx-auto px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+      <div>
+        <span class="font-headline text-headline-md block">ROOT4 (√4)</span>
+        <p data-design-text-token="hand-md" class="font-hand text-hand-md text-butter">Rooted in Coffee, Made for Moments.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-md text-label-sm font-label">
+        <a href="#top" class="hover:text-butter transition-colors">Home</a>
+        <a href="#menu" class="hover:text-butter transition-colors">Menu</a>
+        <a href="#story" class="hover:text-butter transition-colors">Our Story</a>
+        <a href="#playground" class="hover:text-butter transition-colors">Playground</a>
+      </div>
+      <a href="#top" aria-label="Back to top coffee cup" class="bg-tangerine text-primary px-gutter-md py-gutter-sm rounded-full font-label text-label-sm inline-flex items-center gap-gutter-xs hover:-translate-y-1 transition-transform">
+        <span class="material-symbols-outlined" aria-hidden="true">coffee</span>
+        <span>Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    const heroBubbles = [
+      '"Tap me for a coffee bounce!"',
+      '"One more coffee? Obviously."',
+      '"Good things take time. Like coffee."',
+      '"Croissy says hi!"'
+    ];
+    let hbIdx = 0;
+    function heroMiloJump() {
+      const svg = document.getElementById('hero-milo-svg');
+      svg.classList.remove('animate-jump');
+      void svg.offsetWidth;
+      svg.classList.add('animate-jump');
+      hbIdx = (hbIdx + 1) % heroBubbles.length;
+      document.querySelector('#hero-milo-bubble span').textContent = heroBubbles[hbIdx];
+    }
+
+    function selectMood(mood, drink, desc, milo) {
+      document.getElementById('mood-title').textContent = `${mood} — ${drink}`;
+      document.getElementById('mood-desc').textContent = desc;
+      document.getElementById('mood-milo').textContent = `“${milo}”`;
+    }
+
+    function danceMilo() {
+      const svg = document.getElementById('gang-milo');
+      svg.classList.remove('animate-dance');
+      void svg.offsetWidth;
+      svg.classList.add('animate-dance');
+    }
+
+    const miloQuotes = [
+      'Milo: "Stay for another chapter!"',
+      'Milo: "I run on espresso and good playlists."',
+      'Milo: "Have you spotted all 3 hidden √4 stickers?"'
+    ];
+    let mqIdx = 0;
+    function quoteMilo() {
+      mqIdx = (mqIdx + 1) % miloQuotes.length;
+      document.getElementById('milo-gang-quote').textContent = miloQuotes[mqIdx];
+    }
+
+    const croissyQuotes = [
+      'Croissy: "Flaky on the outside, warm on the inside."',
+      'Croissy: "Never trust a morning without pastry."',
+      'Croissy: "Milo thinks he is the boss. Cute."'
+    ];
+    let cqIdx = 0;
+    function quoteCroissy() {
+      cqIdx = (cqIdx + 1) % croissyQuotes.length;
+      document.getElementById('croissy-gang-quote').textContent = croissyQuotes[cqIdx];
+    }
+
+    const secrets = [
+      'Fun fact: √4 = 2 — one cup for you, one for your favourite person.',
+      'Secret menu tip: Ask for extra strawberry drizzle on your Iced Matcha!',
+      'Behind the scenes: Croissy was sketched on a napkin during a rainy afternoon.'
+    ];
+    let sIdx = 0;
+    function revealSecret() {
+      sIdx = (sIdx + 1) % secrets.length;
+      document.getElementById('secret-text').textContent = secrets[sIdx];
+    }
+
+    const notes = [
+      '“You deserve a coffee break.”',
+      '“One more coffee? Obviously.”',
+      '“Good things take time. Like coffee.”',
+      '“Stay for another chapter.”'
+    ];
+    let nIdx = 0;
+    function nextMiloNote() {
+      nIdx = (nIdx + 1) % notes.length;
+      document.getElementById('milo-note').textContent = notes[nIdx];
+    }
+
+    const foundSpots = new Set();
+    function findMilo(el, spotName) {
+      if (!foundSpots.has(spotName)) {
+        foundSpots.add(spotName);
+        document.getElementById('found-count').textContent = foundSpots.size;
+        el.classList.add('bg-pistachio');
+      }
+    }
+  </script>
+
+
+</body></html>
