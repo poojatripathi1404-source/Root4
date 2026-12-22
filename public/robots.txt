@@ -1,5 +1,4 @@
 # ROOT4 Café — robots.txt
-# Replace https://YOUR-DOMAIN.com with your live production domain once connected.
 User-agent: *
 Allow: /
 
@@ -7,5 +6,5 @@ Allow: /
 Allow: /assets/
 Allow: /src/assets/
 
-# Sitemap location (update domain before submitting to Google Search Console)
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+# Sitemap location
+Sitemap: https://root4-git-main-pooja-8a75.vercel.app/sitemap.xml

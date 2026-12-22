@@ -8,8 +8,8 @@ export const SITE_CONFIG = {
   brandName: 'ROOT4',
   legalName: 'ROOT4 Café',
   tagline: 'Rooted in Coffee, Made for Moments.',
-  /** Replace with your live production domain (no trailing slash). */
-  siteUrl: '',
+  /** Live production domain (no trailing slash). */
+  siteUrl: 'https://root4-git-main-pooja-8a75.vercel.app',
   locale: 'en_US',
   /** Social share preview image (1200x630 ideal; currently using ROOT4 hero café photo). */
   ogImage:
